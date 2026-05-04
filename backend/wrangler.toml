@@ -1,0 +1,12 @@
+name = "wavr-api"
+main = "src/index.ts"
+compatibility_date = "2025-01-15"
+compatibility_flags = ["nodejs_compat"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "wavr_db"
+database_id = "REPLACE_WITH_YOUR_D1_ID"
+
+[vars]
+SHELBY_API_BASE = "https://api.shelby.example"
